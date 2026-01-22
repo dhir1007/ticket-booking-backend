@@ -22,7 +22,7 @@ public class UserBookingService {
 
     private ObjectMapper objectMapper = new ObjectMapper();
 
-    private final String USERS_PATH = "../localDb/users.json";
+    private final String USERS_PATH = "app/src/main/java/ticket.booking/localDb/users.json";
 
 
     private void loadUsersFromFile() throws IOException{

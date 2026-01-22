@@ -19,6 +19,8 @@ public class User {
         this.ticketsBooked = ticketsBooked;
         this.userId = userId;
     }
+    public User(){
+    }
 
     public String getName(){
         return name;
@@ -61,8 +63,8 @@ public class User {
     }
 
     public void printTickets(){
-        for (int i = 0; i < ticketsBooked.size(); i++) {
-            System.out.println(ticketsBooked.get(i).getTicketInfo());
+        for (Ticket ticket : ticketsBooked) {
+            System.out.println(ticket.getTicketInfo());
         }
     }
 }

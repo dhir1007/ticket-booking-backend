@@ -25,6 +25,7 @@ public class App {
             userBookingService = new UserBookingService();
         } catch (IOException e) {
             System.out.println("There's something wrong");
+            e.printStackTrace();
             return;
         }
 
